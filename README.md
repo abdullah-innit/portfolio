@@ -395,12 +395,13 @@ curl.exe -s -o NUL -w "%{http_code}" https://abdullah-saif.vercel.app/api/contac
 - [x] `npm run test:e2e` passes locally (20/20; port 3000 free).
 - [x] Code pushed to GitHub (no `.env.local` committed) with MIT `LICENSE`.
 - [x] Vercel project created and linked to the GitHub repository; production deployment READY.
-- [x] `NEXT_PUBLIC_SITE_URL` set to the production origin and the project deployed after setting it.
+- [x] `NEXT_PUBLIC_SITE_URL` set to the production origin (`https://abdullah-saif.vercel.app`) and the project deployed after setting it.
+- [x] Professional Vercel alias `abdullah-saif.vercel.app` added and verified; `abdullahportfolio.vercel.app` was already taken by another Vercel team.
 - [ ] `RESEND_API_KEY` + `CONTACT_FROM_EMAIL` set for Production; Resend sender/domain verified; optional `INFO_REQUEST_TO_EMAIL` decided.
 - [ ] `/api/request-info` returns `configured: true` on the live URL after Resend env vars are added and the project redeployed.
 - [ ] Live CV request delivers to `abdullahop31@gmail.com` with the requester email and Reply-To.
-- [ ] Open Graph/Twitter tags show the live URL and portrait image (verified after the `NEXT_PUBLIC_SITE_URL` build).
-- [ ] Optional: add custom domain, run Lighthouse, add real project screenshots/media, send exact dates for AI CON'26 and Caspian if available.
+- [x] Open Graph/Twitter tags show the live URL (`https://abdullah-saif.vercel.app`) and portrait image (`https://abdullah-saif.vercel.app/media/abdullah-portrait.webp`), verified on the live site.
+- [ ] Optional: connect a registered custom domain, run Lighthouse, add real project screenshots/media, send exact dates for AI CON'26 and Caspian if available.
 
 ---
 
