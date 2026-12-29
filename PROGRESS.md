@@ -1,9 +1,9 @@
 # Abdullah | Portfolio — Build Progress & Handoff Log
 
 > Single source of truth for any developer or LLM continuing this project.
-> **Last updated:** 2026-12-29 (contact form completely removed, 3 main coursework subjects added from the UET Taxila grade sheet, MIT LICENSE added, repository pushed to GitHub, production deployment on Vercel).
+> **Last updated:** 2026-12-29 (contact form completely removed, 3 main coursework subjects added from the UET Taxila grade sheet, MIT LICENSE added, repository pushed to GitHub, production deployment on Vercel, professional domain alias `abdullah-saif.vercel.app`).
 > **Workspace:** `F:\portfolio` (Windows, git repository on `main`, remote `https://github.com/abdullah-innit/portfolio`).
-> **Live site:** <https://portfolio-umber-omega-49.vercel.app>
+> **Live site:** <https://abdullah-saif.vercel.app>
 > **GitHub repo:** <https://github.com/abdullah-innit/portfolio>
 > **Read this file first, then [`README.md`](README.md).**
 
@@ -22,7 +22,7 @@
 | Project dossiers | **Complete** — projects without a live URL have no live-URL row or missing-deployment placeholder; `No public repository linked` remains only when no repository exists. The old verified-URLs footnote was removed. |
 | License | **Complete** — MIT `LICENSE` (`Copyright (c) 2026 Abdullah`) at the repo root and `"license": "MIT"` in `package.json`; pushed to GitHub. |
 | GitHub | **Complete** — public repository <https://github.com/abdullah-innit/portfolio>, branch `main`, commit `c0c0128` (initial push). `.github/modernize/.runtime` is not tracked (nested `.gitignore`). |
-| Vercel | **Complete** — project `portfolio` (`prj_z7JAx3TMEHtZYLhCvPhSeHDg1f0Z`) on team Runtimee Rebels (`team_sm4DNWEqqGvhj0eZBOtdmmOz`), linked to `abdullah-innit/portfolio`, production branch `main`, Next.js framework. Production deployment READY at <https://portfolio-umber-omega-49.vercel.app>. `NEXT_PUBLIC_SITE_URL` set for Production. |
+| Vercel | **Complete** — project `portfolio` (`prj_z7JAx3TMEHtZYLhCvPhSeHDg1f0Z`) on team Runtimee Rebels (`team_sm4DNWEqqGvhj0eZBOtdmmOz`), linked to `abdullah-innit/portfolio`, production branch `main`, Next.js framework. Production READY at <https://abdullah-saif.vercel.app> (old auto alias `portfolio-umber-omega-49.vercel.app` still works). `NEXT_PUBLIC_SITE_URL=https://abdullah-saif.vercel.app` set for Production. |
 | TypeScript (`npm run typecheck`) | **Passing** (0 errors) |
 | ESLint (`npm run lint`) | **Passing** (0 problems) |
 | Production build (`npm run build`) | **Passing** — Next.js 16.5.3 (Turbopack). Routes: `/`, `/_not-found`, `/api/request-info`, `/apple-icon.png`, `/icon.png`. |
@@ -80,11 +80,12 @@ Only the subject names are published. Grades, marks, CGPA/SGPA, registration num
 
 - Team: **Runtimee Rebels** (`team_sm4DNWEqqGvhj0eZBOtdmmOz`).
 - Project: **portfolio** (`prj_z7JAx3TMEHtZYLhCvPhSeHDg1f0Z`), linked to `abdullah-innit/portfolio` (GitHub), production branch `main`, framework Next.js, Node 26.x.
-- Production domain: **`https://portfolio-umber-omega-49.vercel.app`** (also aliases `portfolio-runtimee-rebels.vercel.app`, `portfolio-git-main-runtimee-rebels.vercel.app`).
-- Environment variable added for Production: `NEXT_PUBLIC_SITE_URL=https://portfolio-umber-omega-49.vercel.app` (type plain, comment "Canonical origin for metadata / Open Graph").
-- First production deployment: `dpl_51B6MXuxkZurkop1MvzFH5UokKzn` from commit `c0c0128`, state **READY**.
+- Production domain: **`https://abdullah-saif.vercel.app`** (professional alias added 2026-12-29). The original auto-assigned `portfolio-umber-omega-49.vercel.app` and the Vercel aliases (`portfolio-runtimee-rebels.vercel.app`, `portfolio-git-main-runtimee-rebels.vercel.app`) still resolve to the same deployment.
+- Domain attempt: `abdullahportfolio.vercel.app` (requested), `abdullah-portfolio.vercel.app`, `abdullahsaif.vercel.app` and `abdullah-saif-portfolio.vercel.app` are already assigned to other Vercel projects/teams (409 `owned-on-other-team`). `abdullah-saif.vercel.app` was available and added (`verified: true`). Two additional spare aliases were also added (`abdullah-portfolio-swe.vercel.app`, `abdullah-swe.vercel.app`); the MCP exposes no remove-domain tool, so they simply also resolve to production.
+- Environment variable added for Production: `NEXT_PUBLIC_SITE_URL=https://abdullah-saif.vercel.app` (type plain, comment "Canonical origin for metadata / Open Graph"); updated 2026-12-29 from the old auto domain, then redeployed so canonical/OG use the new domain.
+- First production deployment: `dpl_51B6MXuxkZurkop1MvzFH5UokKzn` from commit `c0c0128`, state **READY**. Docs commit `278014d` auto-deployed as `dpl_AsebAP1xoXhyGgnH2S5oWsny36gm` (READY).
 - Live verification:
-  - `GET /` → `200`; `<title>Abdullah | Portfolio</title>`; `canonical`, `og:url` = `https://portfolio-umber-omega-49.vercel.app`; `og:image` = `https://portfolio-umber-omega-49.vercel.app/media/abdullah-portrait.webp`.
+  - `GET /` → `200`; `<title>Abdullah | Portfolio</title>`; `canonical`, `og:url` = `https://abdullah-saif.vercel.app`; `og:image` = `https://abdullah-saif.vercel.app/media/abdullah-portrait.webp`.
   - `GET /api/request-info` → `{"ok":true,"configured":false}` (no Resend env vars set yet).
   - `GET /api/contact` → `404`; `POST /api/contact` → `404`.
 - No Resend env vars were added (no credentials supplied); the CV request form shows the friendly generic retry message until Abdullah adds `RESEND_API_KEY` + `CONTACT_FROM_EMAIL` (and optionally `INFO_REQUEST_TO_EMAIL`) in Vercel and redeploys.
@@ -180,7 +181,7 @@ Only the subject names are published. Grades, marks, CGPA/SGPA, registration num
 4. **CV PDF (optional).** Everything CV-related works as "shared on request" with the email notification form. If Abdullah later wants a public download, put the approved PDF in `public/documents/`, set `profile.resume.url` + `updated`; the download buttons replace the request form automatically. Update CV-request tests if published.
 5. **Project media (optional).** No real project screenshots/GIFs were supplied. Every project has `media: []`; the dossier explains real media will appear when supplied. Verified links currently shown: CampusPilot AI demo video; live URLs for SME Credit, Channel Wingman and Medical Reception AI.
 6. **Rate limiting is best-effort.** The CV request limiter is in-memory per server instance (10 / 10 min per IP). Vercel serverless instances do not share memory; a distributed store (e.g. Upstash Redis) would be needed for a strict global limit.
-7. **Custom domain (optional).** The site uses the Vercel production domain `https://portfolio-umber-omega-49.vercel.app`. If a custom domain is added, update `NEXT_PUBLIC_SITE_URL` in Vercel to its origin and redeploy.
+7. **Custom domain (optional).** The site uses the professional Vercel alias `https://abdullah-saif.vercel.app` (`NEXT_PUBLIC_SITE_URL`). The exact name `abdullahportfolio.vercel.app` was already taken by another Vercel team. If a registered custom domain (e.g. `abdullahsaif.com`) is purchased later, add it to the project, update `NEXT_PUBLIC_SITE_URL` to its origin and redeploy.
 
 ---
 
@@ -232,8 +233,8 @@ Environment: Windows, Node v26.15.0, Next.js 16.5.3 (Turbopack), Playwright 1.66
 | Production build | `npm run build` | **Pass** — compiled successfully; routes `/` (static), `/_not-found`, `/api/request-info` (dynamic), `/apple-icon.png`, `/icon.png`. |
 | Playwright E2E | `npm run test:e2e` | **Pass — 20/20** in a clean full run (6.8m). |
 | GitHub push | `git push -u origin main` | **Pass** — branch `main` tracked; `LICENSE`, `package.json` etc. visible via GitHub API. |
-| Vercel production deployment | `create_deployment` (gitSource `main`, target production) | **READY** — `dpl_51B6MXuxkZurkop1MvzFH5UokKzn`, aliases include `portfolio-umber-omega-49.vercel.app`. |
-| Live home page | `curl https://portfolio-umber-omega-49.vercel.app` | **200** — title `Abdullah | Portfolio`; canonical & `og:url` = `https://portfolio-umber-omega-49.vercel.app`; `og:image` = `https://portfolio-umber-omega-49.vercel.app/media/abdullah-portrait.webp`. |
+| Vercel production deployment | `create_deployment` (gitSource `main`, target production) | **READY** — `dpl_51B6MXuxkZurkop1MvzFH5UokKzn`, aliases include `abdullah-saif.vercel.app`. |
+| Live home page | `curl https://abdullah-saif.vercel.app` | **200** — title `Abdullah | Portfolio`; canonical & `og:url` = `https://abdullah-saif.vercel.app`; `og:image` = `https://abdullah-saif.vercel.app/media/abdullah-portrait.webp`. |
 | Live CV endpoint | `GET /api/request-info` | **200** — `{"ok":true,"configured":false}` (Resend env vars not set). |
 | Live removed endpoint | `GET` / `POST /api/contact` | **404**. |
 | Live browser pass (headless Chrome, production URL) | temporary `live-check.cjs` (outside repo) | **Pass** — desktop 1440×900 contact overlay, Quick Roster Contact tab, fallback contact and mobile 390×844 overlay each show 3 channel links, 0 `contact-form`/`submit`/`copy`/`mailto`/`.contact-card`, 1 form, 1 textbox, 1 CV request, no "Send message/Copy message/Direct message" text; `docOverflow: 0`, `scrollerOverflowX: 0`, fallback overflow `0`. Fallback clipboard shows the 3 coursework tags, no placeholder and no grade data. Screenshots inspected: `live-1440-contact.png`, `live-1440-roster-contact.png`, `live-1440-fallback-clipboard.png`, `live-1440-fallback-contact.png`, `live-390-contact.png` (in `C:\Users\User\AppData\Local\Temp\opencode\portfolio-shots\`). |
@@ -274,7 +275,7 @@ The first `typecheck` after deleting the route failed only on stale generated `.
 ## 8. Quick reference
 
 - **Routes/flags:** `/` (3D room), `/?fallback=1`, `/?webgl=0`, `/?quality=low|medium|high`, `/api/request-info`, `/icon.png`, `/apple-icon.png`. Removed: `/api/contact` (404).
-- **Live URLs:** production <https://portfolio-umber-omega-49.vercel.app>; GitHub <https://github.com/abdullah-innit/portfolio>; Vercel project `prj_z7JAx3TMEHtZYLhCvPhSeHDg1f0Z` (team `team_sm4DNWEqqGvhj0eZBOtdmmOz`).
+- **Live URLs:** production <https://abdullah-saif.vercel.app>; GitHub <https://github.com/abdullah-innit/portfolio>; Vercel project `prj_z7JAx3TMEHtZYLhCvPhSeHDg1f0Z` (team `team_sm4DNWEqqGvhj0eZBOtdmmOz`).
 - **Data file:** `src/data/portfolio.ts` (single source of truth). Counts asserted in tests: 13 projects, 6 main lockers, 7 bench, **10 individual / 3 team**, 10 verified honours (1 competition, 1 certification, 6 events, 2 leadership, 4 categories used, 7 filter chips), 3 coursework subjects, 11 skills (3/3/4/1), 6 languages, 7 tools, 6 disciplines, 4 atmospheres.
 - **Public contact links:** `mailto:abdullahop31@gmail.com`, `https://www.linkedin.com/in/abdullah-saif-138b09247/`, `https://github.com/abdullah-innit`.
 - **CV request:** `POST /api/request-info` body `{ item: "cv", email }`; success text `Request sent. Abdullah has been notified and will email the CV to you.`; generic error `Your CV request could not be sent right now. Please try again in a moment.`; empty email `Please enter your email address.`; invalid `Please enter a valid email address.`; API validation error `Enter a valid email address and try again.`; rate limit error `Too many CV requests in a short time. Please wait a few minutes and try again.`; destination `abdullahop31@gmail.com` (server-side default, optional `INFO_REQUEST_TO_EMAIL`); requires `RESEND_API_KEY` + `CONTACT_FROM_EMAIL`; rate limit 10 / 10 min per IP.

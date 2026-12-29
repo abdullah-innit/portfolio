@@ -2,7 +2,7 @@
 
 An interactive 3D football dressing-room portfolio for **Abdullah**, who studies Software Engineering at **University of Engineering and Technology (UET) Taxila** (BS Software Engineering, 2025 to 2029, currently in the 3rd semester) and focuses on **AI Agents | AI & ML | Software Engineering**.
 
-- **Live site:** <https://portfolio-umber-omega-49.vercel.app>
+- **Live site:** <https://abdullah-saif.vercel.app>
 - **GitHub repository:** <https://github.com/abdullah-innit/portfolio>
 - **License:** [MIT](LICENSE) (Copyright © 2026 Abdullah)
 
@@ -225,7 +225,7 @@ Copy `.env.example` to `.env.local` for local development. Nothing is required t
 | `CONTACT_FROM_EMAIL` | CV requests | Verified Resend sender, e.g. `Portfolio <onboarding@resend.dev>` for initial testing or an address on a domain verified in Resend. |
 | `INFO_REQUEST_TO_EMAIL` | Optional | Server-side override for CV request notifications. Defaults to `abdullahop31@gmail.com` when unset. Never exposed to the browser. |
 | `RESEND_API_BASE_URL` | Optional (tests only) | Override the Resend API base URL (defaults to `https://api.resend.com`). Used by tests for a local mock; leave unset in production. |
-| `NEXT_PUBLIC_SITE_URL` | Set in Vercel Production | Canonical origin used for `<link rel="canonical">`, Open Graph `og:url` / `og:image` and Twitter image URLs (origin-normalised; path/query discarded). Read at **build time**, so set it in Vercel before building. Falls back to `http://localhost:3000` when unset. Live value: `https://portfolio-umber-omega-49.vercel.app`. |
+| `NEXT_PUBLIC_SITE_URL` | Set in Vercel Production | Canonical origin used for `<link rel="canonical">`, Open Graph `og:url` / `og:image` and Twitter image URLs (origin-normalised; path/query discarded). Read at **build time**, so set it in Vercel before building. Falls back to `http://localhost:3000` when unset. Live value: `https://abdullah-saif.vercel.app`. |
 
 - **CV requests:** need `RESEND_API_KEY` + `CONTACT_FROM_EMAIL`. Without those two, `/api/request-info` reports `configured: false` on `GET` and returns `503` with the friendly CV failure message on `POST`.
 - **Never commit `.env.local`** or real secrets. In production set variables in the hosting dashboard (Vercel → Project → Settings → Environment Variables), not in the repository.
@@ -249,13 +249,13 @@ The website is static/Next.js on Vercel and cannot send email by itself. The CV 
    | `RESEND_API_KEY` | `re_…` |
    | `CONTACT_FROM_EMAIL` | `Portfolio <hello@your-verified-domain.com>` (or `Portfolio <onboarding@resend.dev>` while testing) |
    | `INFO_REQUEST_TO_EMAIL` | Optional; leave unset to use `abdullahop31@gmail.com` |
-   | `NEXT_PUBLIC_SITE_URL` | `https://portfolio-umber-omega-49.vercel.app` (already set) |
+   | `NEXT_PUBLIC_SITE_URL` | `https://abdullah-saif.vercel.app` (already set) |
 
 5. **Redeploy:** Vercel → **Deployments → ⋯ → Redeploy** (environment variables only apply to new deployments).
 6. **Verify:**
-   - `GET https://portfolio-umber-omega-49.vercel.app/api/request-info` should return `{"ok":true,"configured":true}`.
+   - `GET https://abdullah-saif.vercel.app/api/request-info` should return `{"ok":true,"configured":true}`.
    - Request the CV with your own email; the notification should arrive at `abdullahop31@gmail.com` (or `INFO_REQUEST_TO_EMAIL`) with subject `CV request from <email>`, and replying to it addresses the requester.
-   - `GET https://portfolio-umber-omega-49.vercel.app/api/contact` should return `404`.
+   - `GET https://abdullah-saif.vercel.app/api/contact` should return `404`.
 
 For local testing, put `RESEND_API_KEY` and `CONTACT_FROM_EMAIL` in `.env.local` and run `npm run dev`. Do not commit that file.
 
@@ -270,7 +270,7 @@ For local testing, put `RESEND_API_KEY` and `CONTACT_FROM_EMAIL` in `.env.local`
 - `openGraph`: `title`, `description`, `type: website`, `url: "/"`, `siteName`, `locale: en_US`, `images: [{ url: "/media/abdullah-portrait.webp", width: 960, height: 1280, alt: "Abdullah | AI Agents, AI & ML and Software Engineering" }]`.
 - `twitter`: `card: summary_large_image`, title, description, image `/media/abdullah-portrait.webp`.
 
-The production origin is **`https://portfolio-umber-omega-49.vercel.app`**, set as `NEXT_PUBLIC_SITE_URL` in Vercel Production. Because `/` is a statically prerendered page, `NEXT_PUBLIC_SITE_URL` is read during `next build`; changing it requires a redeploy. Locally you can verify the same behaviour with `$env:NEXT_PUBLIC_SITE_URL='https://your-domain'; npm run build; npm run start`. Only the origin is kept (a path or query in the variable is discarded).
+The production origin is **`https://abdullah-saif.vercel.app`**, set as `NEXT_PUBLIC_SITE_URL` in Vercel Production. Because `/` is a statically prerendered page, `NEXT_PUBLIC_SITE_URL` is read during `next build`; changing it requires a redeploy. Locally you can verify the same behaviour with `$env:NEXT_PUBLIC_SITE_URL='https://your-domain'; npm run build; npm run start`. Only the origin is kept (a path or query in the variable is discarded).
 
 ---
 
@@ -370,18 +370,19 @@ Resolved in this pass: relevant coursework (three main subjects from the supplie
 
 The project is deployed on Vercel (team **Runtimee Rebels**, project `portfolio`, root directory `.`, framework **Next.js**, production branch `main`) and linked to <https://github.com/abdullah-innit/portfolio>. Pushing to `main` triggers a production deployment.
 
-- **Production URL:** <https://portfolio-umber-omega-49.vercel.app>
-- **Canonical origin env:** `NEXT_PUBLIC_SITE_URL=https://portfolio-umber-omega-49.vercel.app` (Production)
+- **Production URL:** <https://abdullah-saif.vercel.app>
+- **Canonical origin env:** `NEXT_PUBLIC_SITE_URL=https://abdullah-saif.vercel.app` (Production)
+- **Other aliases:** the auto-assigned `portfolio-umber-omega-49.vercel.app`, `portfolio-runtimee-rebels.vercel.app` and `portfolio-git-main-runtimee-rebels.vercel.app` still resolve to the same deployment. `abdullahportfolio.vercel.app` and `abdullah-portfolio.vercel.app` were already taken by other Vercel teams, so `abdullah-saif.vercel.app` is the canonical professional alias.
 
 ### Verify the live deployment
 
 ```powershell
 # Should return {"ok":true,"configured":true} once Resend env vars are set and redeployed;
 # currently returns {"ok":true,"configured":false}
-Invoke-RestMethod https://portfolio-umber-omega-49.vercel.app/api/request-info
+Invoke-RestMethod https://abdullah-saif.vercel.app/api/request-info
 
 # The removed message endpoint must return 404
-curl.exe -s -o NUL -w "%{http_code}" https://portfolio-umber-omega-49.vercel.app/api/contact
+curl.exe -s -o NUL -w "%{http_code}" https://abdullah-saif.vercel.app/api/contact
 ```
 
 - Open the site → Contact → the overlay shows only the direct Email/LinkedIn/GitHub links and the CV card. Enter your email in the CV card and click **Request**; once Resend is configured you receive `CV request from <email>` at `abdullahop31@gmail.com` (or `INFO_REQUEST_TO_EMAIL`) with the requester set as Reply-To, and the form shows the success message. Without Resend env vars it shows the clean generic retry message.
